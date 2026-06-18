@@ -1,0 +1,12 @@
+Northstar Region Summary Report
+---------------------------
+North: 14200
+South: 9100
+East: 16700
+West: 10800
+Central: 12400
+
+Total: 63200
+Average: 12640.0
+Highest week: 16700
+Lowest week: 9100
